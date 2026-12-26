@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-25",
+  "packages": [
+    {
+      "id": "blood-lang",
+      "name": "Blood Language Official Skill",
+      "type": "skill",
+      "description": "Official syntax, standard library, and compiler guide for the Blood programming language.",
+      "source": "github:anomalyco/blood/skills/blood",
+      "tags": ["blood", "language", "compiler", "official"],
+      "agents": ["opencode", "codex", "claude"]
+    },
+    {
+      "id": "mcp-sqlite",
+      "name": "SQLite MCP Server",
+      "type": "mcp",
+      "description": "Query, inspect, and manage local SQLite databases directly from your coding agent.",
+      "source": "npm:@modelcontextprotocol/server-sqlite",
+      "config": {
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-sqlite", "./dev.db"]
+      },
+      "tags": ["mcp", "sqlite", "database"],
+      "agents": ["opencode", "codex", "claude"]
+    },
+    {
+      "id": "mcp-filesystem",
+      "name": "Filesystem MCP Server",
+      "type": "mcp",
+      "description": "Secure local file operations and directory inspection via Model Context Protocol.",
+      "source": "npm:@modelcontextprotocol/server-filesystem",
+      "config": {
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+      },
+      "tags": ["mcp", "files", "local"],
+      "agents": ["opencode", "codex", "claude"]
+    },
+    {
+      "id": "mcp-github",
+      "name": "GitHub MCP Server",
+      "type": "mcp",
+      "description": "Manage issues, pull requests, and repositories directly through your AI agent.",
+      "source": "remote:https://api.githubcopilot.com/mcp/",
+      "config": {
+        "url": "https://api.githubcopilot.com/mcp/",
+        "env": ["GITHUB_TOKEN"]
+      },
+      "tags": ["mcp", "github", "git"],
+      "agents": ["opencode", "codex", "claude"]
+    },
+    {
+      "id": "conventional-commits",
+      "name": "Conventional Commits Rules",
+      "type": "instruction",
+      "description": "Standardizes commit messages using the Conventional Commits specification (feat, fix, chore, docs).",
+      "source": "github:SEU_USUARIO/sweat-registry/instructions/conventional-commits.md",
+      "tags": ["git", "commits", "workflow"],
+      "agents": ["opencode", "codex", "claude"]
+    }
+  ]
+}
