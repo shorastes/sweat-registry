@@ -55,7 +55,7 @@
       "name": "Conventional Commits Rules",
       "type": "instruction",
       "description": "Standardizes commit messages using the Conventional Commits specification (feat, fix, chore, docs).",
-      "source": "github:SEU_USUARIO/sweat-registry/instructions/conventional-commits.md",
+      "source": "github:shorastes/sweat-registry/instructions/conventional-commits.md",
       "tags": ["git", "commits", "workflow"],
       "agents": ["opencode", "codex", "claude"]
     }
