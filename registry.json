@@ -12518,6 +12518,30 @@
       ],
       "source": "npm:tavily-mcp",
       "homepage": "https://github.com/tavily-ai/tavily-mcp"
+    },
+    {
+      "id": "mcp-overdrive-lab",
+      "kind": "mcp",
+      "name": "Overdrive Lab Agent",
+      "description": "Draft, review, schedule, and publish a brand’s social posts and check performance. Uses OAuth and requires an Overdrive Lab account.",
+      "category": "productivity",
+      "keywords": [
+        "mcp",
+        "social media",
+        "content scheduling",
+        "brand voice",
+        "publishing",
+        "analytics"
+      ],
+      "tags": [
+        "mcp",
+        "productivity",
+        "marketing",
+        "oauth"
+      ],
+      "source": "remote:https://mcp.overdrivelab.com/mcp",
+      "repo": "shifteddevlabs/overdrive-lab-agents",
+      "homepage": "https://overdrivelab.com/agents"
     }
   ]
 }
